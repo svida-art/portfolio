@@ -422,5 +422,27 @@
       "description": "",
       "alt": ""
     }
+  },
+  {
+    "en": {
+      "id": "f1eb9b1d-809e-41b2-9c80-c98b1b2abac9",
+      "image": "/portfolio/images/FB_IMG_1698569581638.webp",
+      "title": "Co-authorship and illustrations for the book \"Colorful Days. Mysterious Days.\"",
+      "medium": "Watercolor illustration",
+      "year": 2020,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    },
+    "de": {
+      "id": "f1eb9b1d-809e-41b2-9c80-c98b1b2abac9",
+      "image": "/portfolio/images/FB_IMG_1698569581638.webp",
+      "title": "Mitautorin und Illustratorin des Buches „Farbenfrohe Tage. Geheimnisvolle Tage.“",
+      "medium": "Aquarellillustration",
+      "year": 2020,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    }
   }
 ]
