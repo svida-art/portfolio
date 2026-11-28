@@ -400,5 +400,27 @@
       "description": "",
       "alt": ""
     }
+  },
+  {
+    "en": {
+      "id": "d7772d29-9520-4442-ac72-bed7d0afae40",
+      "image": "/portfolio/images/FB_IMG_1698569588005.webp",
+      "title": "Skizzen und gemalte Beobachtungen, vom Bergsee bis zum kleinsten Stängel.",
+      "medium": "Watercolor illustration",
+      "year": 2020,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    },
+    "de": {
+      "id": "d7772d29-9520-4442-ac72-bed7d0afae40",
+      "image": "/portfolio/images/FB_IMG_1698569588005.webp",
+      "title": "Mitautorin und Illustratorin des Buches „Farbenfrohe Tage. Geheimnisvolle Tage.“",
+      "medium": "Aquarellillustration",
+      "year": 2020,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    }
   }
 ]
