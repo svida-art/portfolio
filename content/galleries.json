@@ -31,11 +31,17 @@
     "en": {
       "id": "illustration",
       "title": "Illustration",
-      "description": "Field sketches and painted observations, from mountain water to the smallest stem.",
+      "description": "Illustrations, cover, and book design—a collaboration with poet Anatoliy Molnar.",
       "cover": "04d0dcd2-19b5-488c-a036-2a955e67b18c",
       "coverImage": "",
       "coverAlt": "",
       "works": [
+        {
+          "artwork": "f1eb9b1d-809e-41b2-9c80-c98b1b2abac9"
+        },
+        {
+          "artwork": "d7772d29-9520-4442-ac72-bed7d0afae40"
+        },
         {
           "artwork": "04d0dcd2-19b5-488c-a036-2a955e67b18c"
         }
@@ -44,11 +50,17 @@
     "de": {
       "id": "illustration",
       "title": "Illustration",
-      "description": "Skizzen und gemalte Beobachtungen, vom Bergsee bis zum kleinsten Stängel.",
+      "description": "Illustrationen, Cover und Buchgestaltung in Zusammenarbeit mit dem Dichter Anatoly Molnar.",
       "cover": "04d0dcd2-19b5-488c-a036-2a955e67b18c",
       "coverImage": "",
       "coverAlt": "",
       "works": [
+        {
+          "artwork": "f1eb9b1d-809e-41b2-9c80-c98b1b2abac9"
+        },
+        {
+          "artwork": "d7772d29-9520-4442-ac72-bed7d0afae40"
+        },
         {
           "artwork": "04d0dcd2-19b5-488c-a036-2a955e67b18c"
         }
