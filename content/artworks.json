@@ -598,5 +598,27 @@
       "description": "",
       "alt": ""
     }
+  },
+  {
+    "en": {
+      "id": "a57eb89d-d329-41b0-998c-b88ec324b3dd",
+      "image": "/portfolio/images/RTE Boulder 100+ Floral Places - Lotus Bloom.webp",
+      "title": "RTE Boulder 100+ Floral Places - Lotus Bloom",
+      "medium": "Watercolor on packaging dieline",
+      "year": 2025,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    },
+    "de": {
+      "id": "a57eb89d-d329-41b0-998c-b88ec324b3dd",
+      "image": "/portfolio/images/RTE Boulder 100+ Floral Places - Lotus Bloom.webp",
+      "title": "RTE Boulder 100+ Floral Places - Lotus Bloom",
+      "medium": "Aquarell auf Verpackungs-Stanzkontur",
+      "year": 2025,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    }
   }
 ]
