@@ -532,5 +532,27 @@
       "description": "",
       "alt": ""
     }
+  },
+  {
+    "en": {
+      "id": "8b136dde-8fd0-42d3-9688-c0db2f9a59bb",
+      "image": "/portfolio/images/img021.webp",
+      "title": "Illustrations for the book \"Colorful Days. Mysterious Days.\"",
+      "medium": "Watercolor illustration",
+      "year": 2020,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    },
+    "de": {
+      "id": "8b136dde-8fd0-42d3-9688-c0db2f9a59bb",
+      "image": "/portfolio/images/img021.webp",
+      "title": "Illustratorin des Buches „Farbenfrohe Tage. Geheimnisvolle Tage.“",
+      "medium": "Aquarellillustration",
+      "year": 2020,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    }
   }
 ]
