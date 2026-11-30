@@ -620,5 +620,27 @@
       "description": "",
       "alt": ""
     }
+  },
+  {
+    "en": {
+      "id": "4d69b3c1-9e0a-4194-b3a9-dec9e0c96a7c",
+      "image": "/portfolio/images/magnolia0.webp",
+      "title": "Magnolia",
+      "medium": "Watercolor on paper",
+      "year": 2021,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    },
+    "de": {
+      "id": "4d69b3c1-9e0a-4194-b3a9-dec9e0c96a7c",
+      "image": "/portfolio/images/magnolia0.webp",
+      "title": "Magnolien",
+      "medium": "Aquarell auf Papier",
+      "year": 2021,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    }
   }
 ]
