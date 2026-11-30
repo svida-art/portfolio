@@ -576,5 +576,27 @@
       "description": "",
       "alt": ""
     }
+  },
+  {
+    "en": {
+      "id": "421ed4f2-a761-41d4-8154-46cc26af4125",
+      "image": "/portfolio/images/Знімок екрана 2026-11-30 о 10.53.18.webp",
+      "title": "RTE Boulder 100+ Coral Places - Seablue Hush",
+      "medium": "Watercolor on packaging dieline",
+      "year": 2025,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    },
+    "de": {
+      "id": "421ed4f2-a761-41d4-8154-46cc26af4125",
+      "image": "/portfolio/images/Знімок екрана 2026-11-30 о 10.53.18.webp",
+      "title": "RTE Boulder 100+ Coral Places - Seablue Hush",
+      "medium": "Aquarell auf Verpackungs-Stanzkontur",
+      "year": 2025,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    }
   }
 ]
