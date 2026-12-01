@@ -25,7 +25,13 @@
       "coverAlt": "Two sage-glazed stoneware cups and a shallow dish on linen by a window",
       "intro": "Keramik-Mal-Art",
       "body": "<p>The workshops are based on inspiration drawn from—and the interpretation of—works by significant artists, with support from the adult education center (VHS). The courses were conducted through a collaboration between two specialists: ceramicist Claudia Schrammen-Herrmann and artist Marina Svida-Yakovenko.</p>",
-      "photos": [],
+      "photos": [
+        {
+          "image": "/portfolio/images/керамика.webp",
+          "caption": "",
+          "alt": ""
+        }
+      ],
       "inquiryUrl": "",
       "inquiryLabel": ""
     },
@@ -36,7 +42,13 @@
       "coverAlt": "Zwei salbeigrün glasierte Steinzeugbecher und eine flache Schale auf Leinen am Fenster",
       "intro": "Keramik-Mal-Art",
       "body": "<p>Die Workshops basieren auf der Inspiration durch und der Interpretation von Werken bedeutender Künstlerpersönlichkeiten – mit Unterstützung der VHS. Die Kurse fanden in Kooperation zweier Fachfrauen statt: der Keramikerin Claudia Schrammen-Herrmann und der Künstlerin Marina Svida-Yakovenko.</p>",
-      "photos": [],
+      "photos": [
+        {
+          "image": "/portfolio/images/керамика.webp",
+          "caption": "",
+          "alt": ""
+        }
+      ],
       "inquiryUrl": "",
       "inquiryLabel": ""
     }
