@@ -642,5 +642,27 @@
       "description": "",
       "alt": ""
     }
+  },
+  {
+    "en": {
+      "id": "2874da1c-9c2d-4882-8d4f-47ffc28505e3",
+      "image": "/portfolio/images/peony2.webp",
+      "title": "Peony",
+      "medium": "Watercolor on paper",
+      "year": 2020,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    },
+    "de": {
+      "id": "2874da1c-9c2d-4882-8d4f-47ffc28505e3",
+      "image": "/portfolio/images/peony2.webp",
+      "title": "Pfingstrosen",
+      "medium": "Aquarell auf Papier",
+      "year": 2020,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    }
   }
 ]
