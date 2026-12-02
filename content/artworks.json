@@ -686,5 +686,27 @@
       "description": "",
       "alt": ""
     }
+  },
+  {
+    "en": {
+      "id": "2a0650c8-e843-480d-aef6-b52681226944",
+      "image": "/portfolio/images/CVJM.webp",
+      "title": "Svida_art painting course, supported by the CVJM",
+      "medium": "Instruction in classical painting techniques: watercolor, acrylic, gouache",
+      "year": 2022,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    },
+    "de": {
+      "id": "2a0650c8-e843-480d-aef6-b52681226944",
+      "image": "/portfolio/images/CVJM.webp",
+      "title": "Malkurs Svida_art mit Unterstützung des CVJM",
+      "medium": "Unterricht in klassischen Maltechniken: Aquarell, Acryl, Gouache",
+      "year": 2022,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    }
   }
 ]
