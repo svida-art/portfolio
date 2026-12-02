@@ -2,19 +2,25 @@
   {
     "en": {
       "id": "painting-classes",
-      "coverImage": "/portfolio/images/artworks/harbour.webp",
-      "coverAlt": "Blue fishing boats below sunlit terracotta rooftops",
       "title": "Drawing & Painting Classes",
-      "intro": "Drawing and watercolor sessions for beginners and returning artists.",
-      "body": "<p>We start with observation and simple sketches, then build up color in transparent washes. Bring a sketchbook and any materials you already enjoy using.</p>"
+      "coverImage": "/portfolio/images/CVJM.webp",
+      "coverAlt": "",
+      "intro": "Drawing and watercolor sessions.",
+      "body": "<p>Wir beginnen mit Beobachtungen und einfachen Skizzen, diskutieren darüber und wählen dann eine Technik aus.</p>",
+      "photos": [],
+      "inquiryUrl": "",
+      "inquiryLabel": ""
     },
     "de": {
       "id": "painting-classes",
-      "coverImage": "/portfolio/images/artworks/harbour.webp",
-      "coverAlt": "Blaue Fischerboote unter sonnenbeschienenen Ziegeldächern",
       "title": "Zeichen- und Malkurse",
-      "intro": "Zeichen- und Aquarellkurse für Einsteiger und Wiedereinsteiger.",
-      "body": "<p>Wir beginnen mit Beobachtungen und einfachen Skizzen und bauen die Farbe dann in transparenten Lasuren auf. Bringen Sie ein Skizzenbuch und Materialien mit, mit denen Sie gerne arbeiten.</p>"
+      "coverImage": "/portfolio/images/CVJM.webp",
+      "coverAlt": "",
+      "intro": "Zeichen- und Aquarellkurse.",
+      "body": "<p>Wir beginnen mit Beobachtungen und einfachen Skizzen und bauen die Farbe dann in transparenten Lasuren auf. Bringen Sie ein Skizzenbuch und Materialien mit, mit denen Sie gerne arbeiten.</p>",
+      "photos": [],
+      "inquiryUrl": "",
+      "inquiryLabel": ""
     }
   },
   {
