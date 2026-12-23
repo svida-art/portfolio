@@ -4,10 +4,10 @@ backend:
   branch: main
   auth_methods: [token]
 publish_mode: simple
-site_url: https://svida-art.github.io/portfolio/
-display_url: https://svida-art.github.io/portfolio/
+site_url: https://svida-art.com/
+display_url: https://svida-art.com/
 media_folder: images
-public_folder: /portfolio/images
+public_folder: /images
 
 i18n:
   structure: single_file
@@ -32,7 +32,7 @@ collections:
         label: Homepage
         file: content/home.json
         i18n: true
-        preview_path: 'portfolio/index.html?lang={{locale}}'
+        preview_path: '/index.html?lang={{locale}}'
         fields:
           - {name: pageTitle, label: Browser page title, widget: string, i18n: true}
           - &artwork-relation
@@ -51,7 +51,7 @@ collections:
         label: Portfolio Overview
         file: content/portfolio.json
         i18n: true
-        preview_path: 'portfolio/portfolio.html?lang={{locale}}'
+        preview_path: '/portfolio.html?lang={{locale}}'
         fields:
           - &title {name: title, label: Title, widget: string, i18n: true}
           - &intro {name: intro, label: Introduction, widget: text, i18n: true, required: false}
@@ -59,13 +59,13 @@ collections:
         label: Services Overview
         file: content/services-overview.json
         i18n: true
-        preview_path: 'portfolio/services.html?lang={{locale}}'
+        preview_path: '/services.html?lang={{locale}}'
         fields: [*title, *intro]
       - name: about
         label: About Me
         file: content/about.json
         i18n: true
-        preview_path: 'portfolio/about.html?lang={{locale}}'
+        preview_path: '/about.html?lang={{locale}}'
         fields:
           - *title
           - *intro
@@ -79,13 +79,13 @@ collections:
         label: News Overview
         file: content/news-overview.json
         i18n: true
-        preview_path: 'portfolio/news.html?lang={{locale}}'
+        preview_path: '/news.html?lang={{locale}}'
         fields: [*title, *intro]
       - name: contact
         label: Contact
         file: content/contact.json
         i18n: true
-        preview_path: 'portfolio/contact.html?lang={{locale}}'
+        preview_path: '/contact.html?lang={{locale}}'
         fields:
           - *title
           - *intro
@@ -128,7 +128,7 @@ collections:
     identifier_field: id
     summary: '{{title}}'
     thumbnail: coverImage
-    preview_path: 'portfolio/gallery.html?id={{fields.id}}&lang={{locale}}'
+    preview_path: '/gallery.html?id={{fields.id}}&lang={{locale}}'
     fields:
       - {<<: *id, label: Gallery ID}
       - *title
@@ -154,7 +154,7 @@ collections:
     label_singular: Service
     file: content/services.json
     i18n: true
-    preview_path: 'portfolio/service.html?id={{fields.id}}&lang={{locale}}'
+    preview_path: '/service.html?id={{fields.id}}&lang={{locale}}'
     thumbnail: coverImage
     fields:
       - {<<: *id, label: Service ID}
@@ -182,7 +182,7 @@ collections:
     label_singular: News Article
     file: content/news.json
     i18n: true
-    preview_path: 'portfolio/article.html?id={{fields.id}}&lang={{locale}}'
+    preview_path: '/article.html?id={{fields.id}}&lang={{locale}}'
     fields:
       - {<<: *id, label: Article ID}
       - *title
