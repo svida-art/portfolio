@@ -3,7 +3,7 @@
     "en": {
       "id": "painting-classes",
       "title": "Drawing & Painting Classes",
-      "coverImage": "/portfolio/images/CVJM.webp",
+      "coverImage": "/images/CVJM.webp",
       "coverAlt": "",
       "intro": "Drawing and watercolor sessions.",
       "body": "<p>Wir beginnen mit Beobachtungen und einfachen Skizzen, diskutieren darüber und wählen dann eine Technik aus.</p>",
@@ -14,7 +14,7 @@
     "de": {
       "id": "painting-classes",
       "title": "Zeichen- und Malkurse",
-      "coverImage": "/portfolio/images/CVJM.webp",
+      "coverImage": "/images/CVJM.webp",
       "coverAlt": "",
       "intro": "Zeichen- und Aquarellkurse.",
       "body": "<p>Wir beginnen mit Beobachtungen und einfachen Skizzen und bauen die Farbe dann in transparenten Lasuren auf. Bringen Sie ein Skizzenbuch und Materialien mit, mit denen Sie gerne arbeiten.</p>",
@@ -27,13 +27,13 @@
     "en": {
       "id": "ceramics",
       "title": "Ceramics",
-      "coverImage": "/portfolio/images/керамика.webp",
+      "coverImage": "/images/керамика.webp",
       "coverAlt": "Two sage-glazed stoneware cups and a shallow dish on linen by a window",
       "intro": "Keramik-Mal-Art",
       "body": "<p>The workshops are based on inspiration drawn from—and the interpretation of—works by significant artists, with support from the adult education center (VHS). The courses were conducted through a collaboration between two specialists: ceramicist Claudia Schrammen-Herrmann and artist Marina Svida-Yakovenko.</p>",
       "photos": [
         {
-          "image": "/portfolio/images/керамика.webp",
+          "image": "/images/керамика.webp",
           "caption": "",
           "alt": ""
         }
@@ -44,13 +44,13 @@
     "de": {
       "id": "ceramics",
       "title": "Keramik",
-      "coverImage": "/portfolio/images/керамика.webp",
+      "coverImage": "/images/керамика.webp",
       "coverAlt": "Zwei salbeigrün glasierte Steinzeugbecher und eine flache Schale auf Leinen am Fenster",
       "intro": "Keramik-Mal-Art",
       "body": "<p>Die Workshops basieren auf der Inspiration durch und der Interpretation von Werken bedeutender Künstlerpersönlichkeiten – mit Unterstützung der VHS. Die Kurse fanden in Kooperation zweier Fachfrauen statt: der Keramikerin Claudia Schrammen-Herrmann und der Künstlerin Marina Svida-Yakovenko.</p>",
       "photos": [
         {
-          "image": "/portfolio/images/керамика.webp",
+          "image": "/images/керамика.webp",
           "caption": "",
           "alt": ""
         }
@@ -62,19 +62,19 @@
   {
     "en": {
       "id": "commissions",
-      "coverImage": "/portfolio/images/artworks/poppy.webp",
+      "coverImage": "/images/artworks/poppy.webp",
       "coverAlt": "An open golden poppy and curling buds painted on warm paper",
       "title": "Commissions",
       "intro": "A painting can begin with a place, a person, or a small object you want to remember.",
       "body": "<h2>Working together</h2><p>For portraits, botanical studies, and editorial illustration, send a short description of your idea. We can choose a format and discuss the first sketch together.</p>",
       "photos": [
         {
-          "image": "/portfolio/images/artworks/poppy.webp",
+          "image": "/images/artworks/poppy.webp",
           "alt": "An open golden poppy and curling buds painted on warm paper",
           "caption": "Golden Poppy"
         },
         {
-          "image": "/portfolio/images/artworks/profile.webp",
+          "image": "/images/artworks/profile.webp",
           "alt": "A woman in profile, her hair loosely gathered, in soft rose and umber",
           "caption": "Afternoon Light"
         }
@@ -84,19 +84,19 @@
     },
     "de": {
       "id": "commissions",
-      "coverImage": "/portfolio/images/artworks/poppy.webp",
+      "coverImage": "/images/artworks/poppy.webp",
       "coverAlt": "Eine goldene Mohnblüte und geschwungene Knospen auf warmem Papier",
       "title": "Auftragsarbeiten",
       "intro": "Ein Bild kann mit einem Ort, einer Person oder einem kleinen Erinnerungsstück beginnen.",
       "body": "<h2>Zusammenarbeit</h2><p>Für Porträts, botanische Studien und Illustrationen genügt zunächst eine kurze Beschreibung Ihrer Idee. Gemeinsam wählen wir ein Format und besprechen die erste Skizze.</p>",
       "photos": [
         {
-          "image": "/portfolio/images/artworks/poppy.webp",
+          "image": "/images/artworks/poppy.webp",
           "alt": "Eine goldene Mohnblüte und geschwungene Knospen auf warmem Papier",
           "caption": "Goldener Mohn"
         },
         {
-          "image": "/portfolio/images/artworks/profile.webp",
+          "image": "/images/artworks/profile.webp",
           "alt": "Frauenprofil mit locker gebundenem Haar in zartem Rosa und Umbra",
           "caption": "Nachmittagslicht"
         }

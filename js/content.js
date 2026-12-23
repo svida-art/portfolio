@@ -40,9 +40,8 @@ function safeUrl(value, image = false) {
   const path = text(value);
   if (!path) return;
   try {
-    // The CMS stores repository-root media paths. GitHub Pages serves them under /portfolio/.
-    const relative = path.startsWith('/portfolio/images/') ? path.slice('/portfolio/'.length)
-      : path.startsWith('/images/') ? path.slice(1) : path;
+    // Resolve repository-root media paths relative to the project root.
+    const relative = path.startsWith('/images/') ? path.slice(1) : path;
     const target = new URL(relative, path.startsWith('#') ? location.href : root);
     if (target.protocol === 'https:' || target.protocol === 'http:') return target;
     if (!image && (target.protocol === 'mailto:' || target.protocol === 'tel:')) return target;

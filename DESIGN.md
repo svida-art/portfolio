@@ -548,7 +548,7 @@ No static site generator, JavaScript framework, Node.js environment or package m
 
 ### 10.3. Content rendering
 
-The HTML entry points load the shared stylesheet and the main vanilla JavaScript module. Page renderers fetch their JSON relative to the repository base, including from nested gallery pages. The renderer reads exact-locale text and default-locale shared values from each entry. Shared media values written as `/portfolio/images/…` resolve within the GitHub Pages project path.
+The HTML entry points load the shared stylesheet and the main vanilla JavaScript module. Page renderers fetch their JSON relative to the repository base, including from nested gallery pages. The renderer reads exact-locale text and default-locale shared values from each entry. Shared media values written as `/images/…` resolve within the GitHub Pages project path.
 
 The public entry points share a small, transparent watercolor favicon in both languages. Relative icon links resolve to the repository's `favicon.png` from top-level pages and the nested legacy gallery URLs.
 
