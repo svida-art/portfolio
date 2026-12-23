@@ -730,5 +730,27 @@
       "description": "",
       "alt": ""
     }
+  },
+  {
+    "en": {
+      "id": "b73df293-880c-4376-ad8a-893d2efe4e7b",
+      "image": "/images/керамика.webp",
+      "title": "",
+      "medium": "",
+      "year": null,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    },
+    "de": {
+      "id": "b73df293-880c-4376-ad8a-893d2efe4e7b",
+      "image": "/images/керамика.webp",
+      "title": "",
+      "medium": "",
+      "year": null,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    }
   }
 ]
