@@ -708,5 +708,27 @@
       "description": "",
       "alt": ""
     }
+  },
+  {
+    "en": {
+      "id": "94fdfe11-fa3f-4523-9c70-34af94697f4b",
+      "image": "/images/Prinzenhaus.webp",
+      "title": "Prinzenhaus wine label design",
+      "medium": "Watercolor",
+      "year": 2020,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    },
+    "de": {
+      "id": "94fdfe11-fa3f-4523-9c70-34af94697f4b",
+      "image": "/images/Prinzenhaus.webp",
+      "title": "Design des Weinetiketts „Prinzenhaus“",
+      "medium": "Aquarell",
+      "year": 2020,
+      "dimensions": "",
+      "description": "",
+      "alt": ""
+    }
   }
 ]
