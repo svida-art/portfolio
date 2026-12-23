@@ -117,42 +117,22 @@
   },
   {
     "en": {
-      "id": "portraits",
-      "title": "Portraits",
-      "description": "Faces observed in passing light.",
-      "cover": "15c9c40a-f18d-4bad-a7fd-78c1d635a866",
+      "id": "37063411-7b10-43d2-a3d0-1177462831cd",
+      "title": "Beverage label design",
+      "description": "",
+      "cover": "94fdfe11-fa3f-4523-9c70-34af94697f4b",
       "coverImage": "",
       "coverAlt": "",
-      "works": [
-        {
-          "artwork": "15c9c40a-f18d-4bad-a7fd-78c1d635a866"
-        },
-        {
-          "artwork": "70ab61cc-7dca-4a30-8b40-74ff22aae4ab"
-        },
-        {
-          "artwork": "c5d28b76-92d6-4877-970b-287d5bb7bc88"
-        }
-      ]
+      "works": []
     },
     "de": {
-      "id": "portraits",
-      "title": "Porträts",
-      "description": "Gesichter im wechselnden Licht.",
-      "cover": "15c9c40a-f18d-4bad-a7fd-78c1d635a866",
+      "id": "37063411-7b10-43d2-a3d0-1177462831cd",
+      "title": "Design von Getränkeetiketten",
+      "description": "",
+      "cover": "94fdfe11-fa3f-4523-9c70-34af94697f4b",
       "coverImage": "",
       "coverAlt": "",
-      "works": [
-        {
-          "artwork": "15c9c40a-f18d-4bad-a7fd-78c1d635a866"
-        },
-        {
-          "artwork": "70ab61cc-7dca-4a30-8b40-74ff22aae4ab"
-        },
-        {
-          "artwork": "c5d28b76-92d6-4877-970b-287d5bb7bc88"
-        }
-      ]
+      "works": []
     }
   },
   {
@@ -203,22 +183,42 @@
   },
   {
     "en": {
-      "id": "37063411-7b10-43d2-a3d0-1177462831cd",
-      "title": "Beverage label design",
-      "description": "",
-      "cover": "94fdfe11-fa3f-4523-9c70-34af94697f4b",
+      "id": "portraits",
+      "title": "Portraits",
+      "description": "Faces observed in passing light.",
+      "cover": "15c9c40a-f18d-4bad-a7fd-78c1d635a866",
       "coverImage": "",
       "coverAlt": "",
-      "works": []
+      "works": [
+        {
+          "artwork": "15c9c40a-f18d-4bad-a7fd-78c1d635a866"
+        },
+        {
+          "artwork": "70ab61cc-7dca-4a30-8b40-74ff22aae4ab"
+        },
+        {
+          "artwork": "c5d28b76-92d6-4877-970b-287d5bb7bc88"
+        }
+      ]
     },
     "de": {
-      "id": "37063411-7b10-43d2-a3d0-1177462831cd",
-      "title": "Design von Getränkeetiketten",
-      "description": "",
-      "cover": "94fdfe11-fa3f-4523-9c70-34af94697f4b",
+      "id": "portraits",
+      "title": "Porträts",
+      "description": "Gesichter im wechselnden Licht.",
+      "cover": "15c9c40a-f18d-4bad-a7fd-78c1d635a866",
       "coverImage": "",
       "coverAlt": "",
-      "works": []
+      "works": [
+        {
+          "artwork": "15c9c40a-f18d-4bad-a7fd-78c1d635a866"
+        },
+        {
+          "artwork": "70ab61cc-7dca-4a30-8b40-74ff22aae4ab"
+        },
+        {
+          "artwork": "c5d28b76-92d6-4877-970b-287d5bb7bc88"
+        }
+      ]
     }
   }
 ]
