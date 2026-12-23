@@ -1,12 +1,28 @@
 {
   "en": {
-    "email": "studio@example.com",
     "title": "Contact",
-    "intro": "For commissions, collaborations, or a note about a painting, write to the studio."
+    "intro": "For commissions, collaborations, or a note about a painting, write to the studio.",
+    "body": "",
+    "email": "svida_art@proton.me",
+    "telephone": "",
+    "social": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/svida_art"
+      }
+    ]
   },
   "de": {
-    "email": "studio@example.com",
     "title": "Kontakt",
-    "intro": "Für Aufträge, gemeinsame Projekte oder eine Nachricht zu einem Bild schreiben Sie an das Atelier."
+    "intro": "Für Aufträge, gemeinsame Projekte oder eine Nachricht zu einem Bild schreiben Sie an das Atelier.",
+    "body": "",
+    "email": "svida_art@proton.me",
+    "telephone": "",
+    "social": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/svida_art"
+      }
+    ]
   }
 }
