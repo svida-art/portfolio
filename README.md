@@ -65,7 +65,7 @@ The gallery collection replaces the individual category JSON files. The migratio
 
 New categories use `gallery.html?id=<gallery-id>&lang=<locale>`. Renaming or reordering a category preserves its ID and URL. The original `galleries/design.html`, `galleries/illustration.html`, `galleries/portraits.html` and `galleries/creative-projects.html` entry points load the same collection using their original IDs on GitHub Pages. A missing, unknown or deleted ID shows a localized unavailable message and a link back to Portfolio.
 
-Uploaded image paths look like `/portfolio/images/name.webp` and resolve relative to the project root on public pages. Legacy `pixelSize` metadata in an artwork's English object is optional and used only when it names the current image. The browser also checks its intrinsic size on load. Physical artwork dimensions are an optional caption field.
+Uploaded image paths look like `/images/name.webp` and resolve relative to the project root on public pages. Legacy `pixelSize` metadata in an artwork's English object is optional and used only when it names the current image. The browser also checks its intrinsic size on load. Physical artwork dimensions are an optional caption field.
 
 Sveltia stores formatted text as HTML. The public renderer retains common editorial elements and checks link and image schemes while rebuilding the markup. The font licenses accompany the local WOFF2 files.
 

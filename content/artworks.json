@@ -2,20 +2,20 @@
   {
     "en": {
       "id": "alpine-water",
-      "image": "/portfolio/images/artworks/alpine-water.webp",
+      "image": "/images/artworks/alpine-water.webp",
       "year": 2025,
       "title": "An Alpine Stillness",
       "medium": "Watercolor on paper",
       "alt": "Blue alpine peaks and dark pines reflected in a clear mountain lake",
       "pixelSize": {
-        "image": "/portfolio/images/artworks/alpine-water.webp",
+        "image": "/images/artworks/alpine-water.webp",
         "width": 768,
         "height": 512
       }
     },
     "de": {
       "id": "alpine-water",
-      "image": "/portfolio/images/artworks/alpine-water.webp",
+      "image": "/images/artworks/alpine-water.webp",
       "year": 2025,
       "title": "Alpine Stille",
       "medium": "Aquarell auf Papier",
@@ -25,20 +25,20 @@
   {
     "en": {
       "id": "poppy",
-      "image": "/portfolio/images/artworks/poppy.webp",
+      "image": "/images/artworks/poppy.webp",
       "year": 2025,
       "title": "Golden Poppy",
       "medium": "Watercolor on paper",
       "alt": "An open golden poppy and curling buds painted on warm paper",
       "pixelSize": {
-        "image": "/portfolio/images/artworks/poppy.webp",
+        "image": "/images/artworks/poppy.webp",
         "width": 768,
         "height": 512
       }
     },
     "de": {
       "id": "poppy",
-      "image": "/portfolio/images/artworks/poppy.webp",
+      "image": "/images/artworks/poppy.webp",
       "year": 2025,
       "title": "Goldener Mohn",
       "medium": "Aquarell auf Papier",
@@ -48,20 +48,20 @@
   {
     "en": {
       "id": "profile",
-      "image": "/portfolio/images/artworks/profile.webp",
+      "image": "/images/artworks/profile.webp",
       "year": 2024,
       "title": "Afternoon Light",
       "medium": "Watercolor on paper",
       "alt": "A woman in profile, her hair loosely gathered, in soft rose and umber",
       "pixelSize": {
-        "image": "/portfolio/images/artworks/profile.webp",
+        "image": "/images/artworks/profile.webp",
         "width": 505,
         "height": 512
       }
     },
     "de": {
       "id": "profile",
-      "image": "/portfolio/images/artworks/profile.webp",
+      "image": "/images/artworks/profile.webp",
       "year": 2024,
       "title": "Nachmittagslicht",
       "medium": "Aquarell auf Papier",
@@ -71,20 +71,20 @@
   {
     "en": {
       "id": "harbour",
-      "image": "/portfolio/images/artworks/harbour.webp",
+      "image": "/images/artworks/harbour.webp",
       "year": 2025,
       "title": "Along the Quay",
       "medium": "Watercolor on paper",
       "alt": "Blue fishing boats below sunlit terracotta rooftops",
       "pixelSize": {
-        "image": "/portfolio/images/artworks/harbour.webp",
+        "image": "/images/artworks/harbour.webp",
         "width": 768,
         "height": 512
       }
     },
     "de": {
       "id": "harbour",
-      "image": "/portfolio/images/artworks/harbour.webp",
+      "image": "/images/artworks/harbour.webp",
       "year": 2025,
       "title": "Am Kai",
       "medium": "Aquarell auf Papier",
@@ -94,20 +94,20 @@
   {
     "en": {
       "id": "stem-study",
-      "image": "/portfolio/images/artworks/stem-study.webp",
+      "image": "/images/artworks/stem-study.webp",
       "year": 2025,
       "title": "Poppy, stem detail",
       "medium": "Watercolor on paper",
       "alt": "Tall study of a poppy stem and green seed head",
       "pixelSize": {
-        "image": "/portfolio/images/artworks/stem-study.webp",
+        "image": "/images/artworks/stem-study.webp",
         "width": 352,
         "height": 510
       }
     },
     "de": {
       "id": "stem-study",
-      "image": "/portfolio/images/artworks/stem-study.webp",
+      "image": "/images/artworks/stem-study.webp",
       "year": 2025,
       "title": "Mohn, Stängeldetail",
       "medium": "Aquarell auf Papier",
@@ -117,20 +117,20 @@
   {
     "en": {
       "id": "lake-detail",
-      "image": "/portfolio/images/artworks/lake-detail.webp",
+      "image": "/images/artworks/lake-detail.webp",
       "year": 2025,
       "title": "Lake, reflection detail",
       "medium": "Watercolor on paper",
       "alt": "Square detail of blue-green reflections beneath pine trees",
       "pixelSize": {
-        "image": "/portfolio/images/artworks/lake-detail.webp",
+        "image": "/images/artworks/lake-detail.webp",
         "width": 344,
         "height": 344
       }
     },
     "de": {
       "id": "lake-detail",
-      "image": "/portfolio/images/artworks/lake-detail.webp",
+      "image": "/images/artworks/lake-detail.webp",
       "year": 2025,
       "title": "See, Spiegelungsdetail",
       "medium": "Aquarell auf Papier",
@@ -140,7 +140,7 @@
   {
     "en": {
       "id": "9abfa7e2-7c67-4780-b953-830be73f0dd4",
-      "image": "/portfolio/images/pink dianthus.webp",
+      "image": "/images/pink dianthus.webp",
       "title": "Pink Dianthus",
       "medium": "Watercolor on paper",
       "year": 2025,
@@ -150,7 +150,7 @@
     },
     "de": {
       "id": "9abfa7e2-7c67-4780-b953-830be73f0dd4",
-      "image": "/portfolio/images/pink dianthus.webp",
+      "image": "/images/pink dianthus.webp",
       "title": "Nelken (Dianthus)",
       "medium": "Aquarell auf Papier",
       "year": 2025,
@@ -162,7 +162,7 @@
   {
     "en": {
       "id": "ceb701bd-087f-4818-911a-49afba10347a",
-      "image": "/portfolio/images/magnolia.webp",
+      "image": "/images/magnolia.webp",
       "title": "Magnolia",
       "medium": "Watercolor on paper",
       "year": 2021,
@@ -172,7 +172,7 @@
     },
     "de": {
       "id": "ceb701bd-087f-4818-911a-49afba10347a",
-      "image": "/portfolio/images/magnolia.webp",
+      "image": "/images/magnolia.webp",
       "title": "Magnolien",
       "medium": "Aquarell auf Papier",
       "year": 2021,
@@ -184,7 +184,7 @@
   {
     "en": {
       "id": "80bd460b-b02a-4e91-8e82-73f5acb54d02",
-      "image": "/portfolio/images/пион.webp",
+      "image": "/images/пион.webp",
       "title": "Illustrations for the book \"Colorful Days. Mysterious Days.\"",
       "medium": "Watercolor on paper",
       "year": 2020,
@@ -194,7 +194,7 @@
     },
     "de": {
       "id": "80bd460b-b02a-4e91-8e82-73f5acb54d02",
-      "image": "/portfolio/images/пион.webp",
+      "image": "/images/пион.webp",
       "title": "Illustratorin des Buches „Farbenfrohe Tage. Geheimnisvolle Tage.“",
       "medium": "Aquarell auf Papier",
       "year": 2020,
@@ -206,7 +206,7 @@
   {
     "en": {
       "id": "15c9c40a-f18d-4bad-a7fd-78c1d635a866",
-      "image": "/portfolio/images/Скан091.webp",
+      "image": "/images/Скан091.webp",
       "title": "Portrait with a Pet",
       "medium": "Watercolor on paper",
       "year": 2020,
@@ -216,7 +216,7 @@
     },
     "de": {
       "id": "15c9c40a-f18d-4bad-a7fd-78c1d635a866",
-      "image": "/portfolio/images/Скан091.webp",
+      "image": "/images/Скан091.webp",
       "title": "Porträt mit einem Haustier",
       "medium": "Aquarell auf Papier",
       "year": 2020,
@@ -228,7 +228,7 @@
   {
     "en": {
       "id": "70ab61cc-7dca-4a30-8b40-74ff22aae4ab",
-      "image": "/portfolio/images/пвап.webp",
+      "image": "/images/пвап.webp",
       "title": "Family Portrait",
       "medium": "Watercolor on paper",
       "year": 2020,
@@ -238,7 +238,7 @@
     },
     "de": {
       "id": "70ab61cc-7dca-4a30-8b40-74ff22aae4ab",
-      "image": "/portfolio/images/пвап.webp",
+      "image": "/images/пвап.webp",
       "title": "Familienporträt",
       "medium": "Aquarell auf Papier",
       "year": 2020,
@@ -250,7 +250,7 @@
   {
     "en": {
       "id": "c5d28b76-92d6-4877-970b-287d5bb7bc88",
-      "image": "/portfolio/images/Скан934.webp",
+      "image": "/images/Скан934.webp",
       "title": "Portrait with a pet",
       "medium": "Watercolor on paper",
       "year": 2021,
@@ -260,7 +260,7 @@
     },
     "de": {
       "id": "c5d28b76-92d6-4877-970b-287d5bb7bc88",
-      "image": "/portfolio/images/Скан934.webp",
+      "image": "/images/Скан934.webp",
       "title": "Porträt mit einem Haustier",
       "medium": "Aquarell auf Papier",
       "year": 2021,
@@ -272,7 +272,7 @@
   {
     "en": {
       "id": "70d8d73d-fb0f-4870-9510-791430ab8da1",
-      "image": "/portfolio/images/FWL 001.webp",
+      "image": "/images/FWL 001.webp",
       "title": "FWL Window Design: Vytynanka",
       "medium": "Paper-Cutting (Vytynanka)",
       "year": 2025,
@@ -282,7 +282,7 @@
     },
     "de": {
       "id": "70d8d73d-fb0f-4870-9510-791430ab8da1",
-      "image": "/portfolio/images/FWL 001.webp",
+      "image": "/images/FWL 001.webp",
       "title": "FWL Fenstergestaltung: Vytynanka",
       "medium": "Vytynanka (Scherenschnitt)",
       "year": 2025,
@@ -294,7 +294,7 @@
   {
     "en": {
       "id": "9772e43a-2774-4db3-9f5a-4214ec9a2162",
-      "image": "/portfolio/images/Bildschirmfoto 2025-12-19 um 13.38.58.webp",
+      "image": "/images/Bildschirmfoto 2025-12-19 um 13.38.58.webp",
       "title": "RTE Boulder 100+ Floral Places - Lotus Bloom",
       "medium": "Watercolor on packaging dieline",
       "year": 2025,
@@ -304,7 +304,7 @@
     },
     "de": {
       "id": "9772e43a-2774-4db3-9f5a-4214ec9a2162",
-      "image": "/portfolio/images/Bildschirmfoto 2025-12-19 um 13.38.58.webp",
+      "image": "/images/Bildschirmfoto 2025-12-19 um 13.38.58.webp",
       "title": "RTE Boulder 100+ Floral Places - Lotus Bloom",
       "medium": "Aquarell auf Verpackungs-Stanzkontur",
       "year": 2025,
@@ -316,7 +316,7 @@
   {
     "en": {
       "id": "04d0dcd2-19b5-488c-a036-2a955e67b18c",
-      "image": "/portfolio/images/FB_IMG_1698569570770.webp",
+      "image": "/images/FB_IMG_1698569570770.webp",
       "title": "Co-authorship and illustrations for the book \"Colorful Days. Mysterious Days.\"",
       "medium": "Watercolor illustration",
       "year": 2020,
@@ -326,7 +326,7 @@
     },
     "de": {
       "id": "04d0dcd2-19b5-488c-a036-2a955e67b18c",
-      "image": "/portfolio/images/FB_IMG_1698569570770.webp",
+      "image": "/images/FB_IMG_1698569570770.webp",
       "title": "Mitautorin und Illustratorin des Buches „Farbenfrohe Tage. Geheimnisvolle Tage.“",
       "medium": "Aquarellillustration",
       "year": 2020,
@@ -338,7 +338,7 @@
   {
     "en": {
       "id": "21a1b2a6-2fb9-4909-8eee-6c2f799e30c7",
-      "image": "/portfolio/images/FWL 003.webp",
+      "image": "/images/FWL 003.webp",
       "title": "Window Design: Vytynanka",
       "medium": "Paper-Cutting (Vytynanka)",
       "year": 2025,
@@ -348,7 +348,7 @@
     },
     "de": {
       "id": "21a1b2a6-2fb9-4909-8eee-6c2f799e30c7",
-      "image": "/portfolio/images/FWL 003.webp",
+      "image": "/images/FWL 003.webp",
       "title": "Fenstergestaltung: Vytynanka",
       "medium": "Papierschnitt (Wytynanka)",
       "year": 2025,
@@ -360,7 +360,7 @@
   {
     "en": {
       "id": "555947b6-7c7e-4ce9-bebf-b16a85d9e209",
-      "image": "/portfolio/images/250715 rima0446.webp",
+      "image": "/images/250715 rima0446.webp",
       "title": "FWL Window Design (Krefeld): Vytynanka",
       "medium": "Vytynanka (Scherenschnitt)",
       "year": 2025,
@@ -370,7 +370,7 @@
     },
     "de": {
       "id": "555947b6-7c7e-4ce9-bebf-b16a85d9e209",
-      "image": "/portfolio/images/250715 rima0446.webp",
+      "image": "/images/250715 rima0446.webp",
       "title": "FWL Fenstergestaltung (Krefeld): Vytynanka",
       "medium": "Vytynanka (Scherenschnitt)",
       "year": 2025,
@@ -382,7 +382,7 @@
   {
     "en": {
       "id": "d56147d2-bceb-4d22-8a67-93b12a026e1b",
-      "image": "/portfolio/images/250715 rima0436.webp",
+      "image": "/images/250715 rima0436.webp",
       "title": "FWL Window Design: Vytynanka",
       "medium": "Paper-Cutting (Vytynanka)",
       "year": 2025,
@@ -392,7 +392,7 @@
     },
     "de": {
       "id": "d56147d2-bceb-4d22-8a67-93b12a026e1b",
-      "image": "/portfolio/images/250715 rima0436.webp",
+      "image": "/images/250715 rima0436.webp",
       "title": "FWL Fenstergestaltung: Vytynanka",
       "medium": "Vytynanka (Scherenschnitt)",
       "year": 2025,
@@ -404,7 +404,7 @@
   {
     "en": {
       "id": "d7772d29-9520-4442-ac72-bed7d0afae40",
-      "image": "/portfolio/images/FB_IMG_1698569588005.webp",
+      "image": "/images/FB_IMG_1698569588005.webp",
       "title": "Co-authorship and illustrations for the book \"Colorful Days. Mysterious Days.\"",
       "medium": "Watercolor illustration",
       "year": 2020,
@@ -414,7 +414,7 @@
     },
     "de": {
       "id": "d7772d29-9520-4442-ac72-bed7d0afae40",
-      "image": "/portfolio/images/FB_IMG_1698569588005.webp",
+      "image": "/images/FB_IMG_1698569588005.webp",
       "title": "Mitautorin und Illustratorin des Buches „Farbenfrohe Tage. Geheimnisvolle Tage.“",
       "medium": "Aquarellillustration",
       "year": 2020,
@@ -426,7 +426,7 @@
   {
     "en": {
       "id": "f1eb9b1d-809e-41b2-9c80-c98b1b2abac9",
-      "image": "/portfolio/images/FB_IMG_1698569581638.webp",
+      "image": "/images/FB_IMG_1698569581638.webp",
       "title": "Co-authorship and illustrations for the book \"Colorful Days. Mysterious Days.\"",
       "medium": "Watercolor illustration",
       "year": 2020,
@@ -436,7 +436,7 @@
     },
     "de": {
       "id": "f1eb9b1d-809e-41b2-9c80-c98b1b2abac9",
-      "image": "/portfolio/images/FB_IMG_1698569581638.webp",
+      "image": "/images/FB_IMG_1698569581638.webp",
       "title": "Mitautorin und Illustratorin des Buches „Farbenfrohe Tage. Geheimnisvolle Tage.“",
       "medium": "Aquarellillustration",
       "year": 2020,
@@ -448,7 +448,7 @@
   {
     "en": {
       "id": "72305ecb-6116-49fb-b707-a9c97e9f2186",
-      "image": "/portfolio/images/Знімок екрана 2026-11-30 о 08.46.11.webp",
+      "image": "/images/Знімок екрана 2026-11-30 о 08.46.11.webp",
       "title": "Package design",
       "medium": "Watercolor on packaging dieline",
       "year": 2025,
@@ -458,7 +458,7 @@
     },
     "de": {
       "id": "72305ecb-6116-49fb-b707-a9c97e9f2186",
-      "image": "/portfolio/images/Знімок екрана 2026-11-30 о 08.46.11.webp",
+      "image": "/images/Знімок екрана 2026-11-30 о 08.46.11.webp",
       "title": "Verpackungsdesign",
       "medium": "Aquarell auf Verpackungs-Stanzkontur",
       "year": 2025,
@@ -470,7 +470,7 @@
   {
     "en": {
       "id": "8604ed4c-d497-42eb-8d9d-4d708f0b28f7",
-      "image": "/portfolio/images/Знімок екрана 2026-11-30 о 08.46.41.webp",
+      "image": "/images/Знімок екрана 2026-11-30 о 08.46.41.webp",
       "title": "RTE Boulder 100+ Floral Places - Lotus Bloom",
       "medium": "Watercolor on packaging dieline",
       "year": 2025,
@@ -480,7 +480,7 @@
     },
     "de": {
       "id": "8604ed4c-d497-42eb-8d9d-4d708f0b28f7",
-      "image": "/portfolio/images/Знімок екрана 2026-11-30 о 08.46.41.webp",
+      "image": "/images/Знімок екрана 2026-11-30 о 08.46.41.webp",
       "title": "RTE Boulder 100+ Floral Places - Lotus Bloom",
       "medium": "Aquarell auf Verpackungs-Stanzkontur",
       "year": 2025,
@@ -492,7 +492,7 @@
   {
     "en": {
       "id": "824adeba-c6ff-4942-9357-7469625f04d8",
-      "image": "/portfolio/images/FB_IMG_1698569570770-1.webp",
+      "image": "/images/FB_IMG_1698569570770-1.webp",
       "title": "Co-authorship and illustrations for the book \"Colorful Days. Mysterious Days.\"",
       "medium": "Watercolor illustration",
       "year": 2020,
@@ -502,7 +502,7 @@
     },
     "de": {
       "id": "824adeba-c6ff-4942-9357-7469625f04d8",
-      "image": "/portfolio/images/FB_IMG_1698569570770-1.webp",
+      "image": "/images/FB_IMG_1698569570770-1.webp",
       "title": "Mitautorin und Illustratorin des Buches „Farbenfrohe Tage. Geheimnisvolle Tage.“",
       "medium": "Aquarellillustration",
       "year": 2020,
@@ -514,7 +514,7 @@
   {
     "en": {
       "id": "7abd2b67-7303-4742-b5a0-83e6907620d9",
-      "image": "/portfolio/images/img018.webp",
+      "image": "/images/img018.webp",
       "title": "Illustrations for the book \"Colorful Days. Mysterious Days.\"",
       "medium": "Watercolor illustration",
       "year": 2020,
@@ -524,7 +524,7 @@
     },
     "de": {
       "id": "7abd2b67-7303-4742-b5a0-83e6907620d9",
-      "image": "/portfolio/images/img018.webp",
+      "image": "/images/img018.webp",
       "title": "Illustratorin des Buches „Farbenfrohe Tage. Geheimnisvolle Tage.“",
       "medium": "Aquarellillustration",
       "year": 2020,
@@ -536,7 +536,7 @@
   {
     "en": {
       "id": "8b136dde-8fd0-42d3-9688-c0db2f9a59bb",
-      "image": "/portfolio/images/img021.webp",
+      "image": "/images/img021.webp",
       "title": "Illustrations for the book \"Colorful Days. Mysterious Days.\"",
       "medium": "Watercolor illustration",
       "year": 2020,
@@ -546,7 +546,7 @@
     },
     "de": {
       "id": "8b136dde-8fd0-42d3-9688-c0db2f9a59bb",
-      "image": "/portfolio/images/img021.webp",
+      "image": "/images/img021.webp",
       "title": "Illustratorin des Buches „Farbenfrohe Tage. Geheimnisvolle Tage.“",
       "medium": "Aquarellillustration",
       "year": 2020,
@@ -558,7 +558,7 @@
   {
     "en": {
       "id": "917a9874-10c4-46bb-80d0-787167269491",
-      "image": "/portfolio/images/RTE Boulder 100+ Coral Places - Seablue Hush.webp",
+      "image": "/images/RTE Boulder 100+ Coral Places - Seablue Hush.webp",
       "title": "RTE Boulder 100+ Coral Places - Seablue Hush",
       "medium": "Watercolor on packaging dieline",
       "year": 2025,
@@ -568,7 +568,7 @@
     },
     "de": {
       "id": "917a9874-10c4-46bb-80d0-787167269491",
-      "image": "/portfolio/images/RTE Boulder 100+ Coral Places - Seablue Hush.webp",
+      "image": "/images/RTE Boulder 100+ Coral Places - Seablue Hush.webp",
       "title": "RTE Boulder 100+ Coral Places - Seablue Hush",
       "medium": "Aquarell auf Verpackungs-Stanzkontur",
       "year": 2025,
@@ -580,7 +580,7 @@
   {
     "en": {
       "id": "421ed4f2-a761-41d4-8154-46cc26af4125",
-      "image": "/portfolio/images/Знімок екрана 2026-11-30 о 10.53.18.webp",
+      "image": "/images/Знімок екрана 2026-11-30 о 10.53.18.webp",
       "title": "RTE Boulder 100+ Coral Places - Seablue Hush",
       "medium": "Watercolor on packaging dieline",
       "year": 2025,
@@ -590,7 +590,7 @@
     },
     "de": {
       "id": "421ed4f2-a761-41d4-8154-46cc26af4125",
-      "image": "/portfolio/images/Знімок екрана 2026-11-30 о 10.53.18.webp",
+      "image": "/images/Знімок екрана 2026-11-30 о 10.53.18.webp",
       "title": "RTE Boulder 100+ Coral Places - Seablue Hush",
       "medium": "Aquarell auf Verpackungs-Stanzkontur",
       "year": 2025,
@@ -602,7 +602,7 @@
   {
     "en": {
       "id": "a57eb89d-d329-41b0-998c-b88ec324b3dd",
-      "image": "/portfolio/images/RTE Boulder 100+ Floral Places - Lotus Bloom.webp",
+      "image": "/images/RTE Boulder 100+ Floral Places - Lotus Bloom.webp",
       "title": "RTE Boulder 100+ Floral Places - Lotus Bloom",
       "medium": "Watercolor on packaging dieline",
       "year": 2025,
@@ -612,7 +612,7 @@
     },
     "de": {
       "id": "a57eb89d-d329-41b0-998c-b88ec324b3dd",
-      "image": "/portfolio/images/RTE Boulder 100+ Floral Places - Lotus Bloom.webp",
+      "image": "/images/RTE Boulder 100+ Floral Places - Lotus Bloom.webp",
       "title": "RTE Boulder 100+ Floral Places - Lotus Bloom",
       "medium": "Aquarell auf Verpackungs-Stanzkontur",
       "year": 2025,
@@ -624,7 +624,7 @@
   {
     "en": {
       "id": "4d69b3c1-9e0a-4194-b3a9-dec9e0c96a7c",
-      "image": "/portfolio/images/magnolia0.webp",
+      "image": "/images/magnolia0.webp",
       "title": "Magnolia",
       "medium": "Watercolor on paper",
       "year": 2021,
@@ -634,7 +634,7 @@
     },
     "de": {
       "id": "4d69b3c1-9e0a-4194-b3a9-dec9e0c96a7c",
-      "image": "/portfolio/images/magnolia0.webp",
+      "image": "/images/magnolia0.webp",
       "title": "Magnolien",
       "medium": "Aquarell auf Papier",
       "year": 2021,
@@ -646,7 +646,7 @@
   {
     "en": {
       "id": "2874da1c-9c2d-4882-8d4f-47ffc28505e3",
-      "image": "/portfolio/images/peony2.webp",
+      "image": "/images/peony2.webp",
       "title": "Peony",
       "medium": "Watercolor on paper",
       "year": 2020,
@@ -656,7 +656,7 @@
     },
     "de": {
       "id": "2874da1c-9c2d-4882-8d4f-47ffc28505e3",
-      "image": "/portfolio/images/peony2.webp",
+      "image": "/images/peony2.webp",
       "title": "Pfingstrosen",
       "medium": "Aquarell auf Papier",
       "year": 2020,
@@ -668,7 +668,7 @@
   {
     "en": {
       "id": "c30c5745-ca0b-48a8-98d4-f1043ae3813c",
-      "image": "/portfolio/images/peony3.webp",
+      "image": "/images/peony3.webp",
       "title": "Peony",
       "medium": "Watercolor on paper",
       "year": 2020,
@@ -678,7 +678,7 @@
     },
     "de": {
       "id": "c30c5745-ca0b-48a8-98d4-f1043ae3813c",
-      "image": "/portfolio/images/peony3.webp",
+      "image": "/images/peony3.webp",
       "title": "Pfingstrosen",
       "medium": "Aquarell auf Papier",
       "year": 2020,
@@ -690,7 +690,7 @@
   {
     "en": {
       "id": "2a0650c8-e843-480d-aef6-b52681226944",
-      "image": "/portfolio/images/CVJM.webp",
+      "image": "/images/CVJM.webp",
       "title": "Svida_art painting course, supported by the CVJM",
       "medium": "Instruction in classical painting techniques: watercolor, acrylic, gouache",
       "year": 2022,
@@ -700,7 +700,7 @@
     },
     "de": {
       "id": "2a0650c8-e843-480d-aef6-b52681226944",
-      "image": "/portfolio/images/CVJM.webp",
+      "image": "/images/CVJM.webp",
       "title": "Malkurs Svida_art mit Unterstützung des CVJM",
       "medium": "Unterricht in klassischen Maltechniken: Aquarell, Acryl, Gouache",
       "year": 2022,
