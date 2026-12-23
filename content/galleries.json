@@ -200,5 +200,25 @@
         }
       ]
     }
+  },
+  {
+    "en": {
+      "id": "37063411-7b10-43d2-a3d0-1177462831cd",
+      "title": "Beverage label design",
+      "description": "",
+      "cover": "94fdfe11-fa3f-4523-9c70-34af94697f4b",
+      "coverImage": "",
+      "coverAlt": "",
+      "works": []
+    },
+    "de": {
+      "id": "37063411-7b10-43d2-a3d0-1177462831cd",
+      "title": "Design von Getränkeetiketten",
+      "description": "",
+      "cover": "94fdfe11-fa3f-4523-9c70-34af94697f4b",
+      "coverImage": "",
+      "coverAlt": "",
+      "works": []
+    }
   }
 ]
